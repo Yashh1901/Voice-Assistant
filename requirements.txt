@@ -1,0 +1,25 @@
+# Core Dependencies
+python-dotenv==1.2.1
+
+# LangChain & LangGraph
+langchain==0.3.9
+langchain-google-genai==2.0.8
+langchain-groq==0.2.1
+langgraph==0.2.53
+langchain-core==0.3.30
+langchain-community==0.3.9
+
+# Speech-to-Text & Text-to-Speech (Deepgram)
+deepgram-sdk==4.8.1
+
+# Audio Processing
+pyaudio==0.2.14
+numpy==2.2.0
+
+# Async Support
+aiohttp==3.13.1
+websockets==14.1
+
+# Utilities
+colorama==0.4.6
+pydantic==2.10.3
